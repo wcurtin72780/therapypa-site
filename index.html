@@ -98,10 +98,11 @@
 
   /* Trust badges */
   .badges{padding:64px 24px 8px}
-  .badges .grid{max-width:880px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;text-align:center}
+  .badges .grid{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);gap:28px;text-align:center}
   .badge svg{width:52px;height:52px;stroke:var(--slate);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
   .badge p{margin:0;font-weight:700;color:var(--ink);font-size:16.5px;line-height:1.35}
   @media(max-width:700px){.badges .grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:700px){.badges .badge:last-child{grid-column:1/-1}}
 
   /* Sections */
   section{scroll-margin-top:96px}
@@ -389,6 +390,10 @@
 <!-- Trust badges -->
 <div class="badges">
   <div class="grid">
+    <div class="badge">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="11" width="36" height="26" rx="2"/><path d="M24 18 v12"/><path d="M18 24 h12"/></svg>
+      <p>In-network with<br>IBX</p>
+    </div>
     <div class="badge">
       <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 14 a8 8 0 0 1 8-8 h14 a8 8 0 0 1 8 8 v12 a8 8 0 0 1-8 8 H18 l-8 7 v-7 a8 8 0 0 1-4-7 z"/><path d="M19 22.5 29 17.5 v11 L19 23.5z" fill="#546a76" stroke="none"/></svg>
       <p>Offers Telehealth<br>Appointments</p>
