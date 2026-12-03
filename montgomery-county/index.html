@@ -25,18 +25,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --green:#2e7d64;
-    --green-dark:#256552;
-    --green-hero:#2b7260;
+    --green:#546a76;
+    --green-dark:#43565f;
+    --green-hero:#546a76;
     --slate:#546a76;
     --slate-dark:#43565f;
     --slate-deep:#3d4f57;
-    --ink:#26312f;
-    --body:#3d4a47;
-    --muted:#64766f;
-    --line:#e3e8e5;
+    --ink:#25313a;
+    --body:#3c484e;
+    --muted:#667680;
+    --line:#e1e8ea;
     --paper:#ffffff;
-    --wash:#f3f6f4;
+    --wash:#f1f5f6;
     --chip:#5f7683;
     --serif:"Lora", Georgia, "Times New Roman", serif;
     --sans:"Source Sans 3", "Helvetica Neue", Arial, sans-serif;
@@ -61,7 +61,7 @@
   .brandmark{width:240px;max-width:72vw;height:auto;display:block;margin:0 auto 12px}
   .name{font-family:var(--serif);font-size:26px;color:var(--ink);letter-spacing:.01em}
   .contactline{margin-top:6px;font-size:15.5px;color:var(--muted);display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
-  .contactline .dot{color:#b9c6c1;font-size:11px}
+  .contactline .dot{color:#b9c6cc;font-size:11px}
   .contactline a{font-weight:600}
   .mail-ic{width:17px;height:17px;vertical-align:-3px;fill:none;stroke:var(--green);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 
@@ -73,7 +73,7 @@
   nav.main a.active{color:var(--green);border-bottom-color:var(--green)}
 
   /* Compact sticky header (appears on scroll, like Fraser's inner pages) */
-  .compact{position:fixed;inset:0 0 auto 0;background:var(--paper);box-shadow:0 1px 0 var(--line),0 6px 18px rgba(38,49,47,.06);z-index:50;transform:translateY(-110%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
+  .compact{position:fixed;inset:0 0 auto 0;background:var(--paper);box-shadow:0 1px 0 var(--line),0 6px 18px rgba(37,49,58,.06);z-index:50;transform:translateY(-110%);visibility:hidden;transition:transform .25s ease,visibility 0s linear .25s}
   .compact.show{transform:translateY(0);visibility:visible;transition:transform .25s ease}
   .compact .row{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;align-items:center;gap:16px}
   .compact .chairs{width:52px;margin:0}
@@ -91,10 +91,10 @@
   /* Hero — full-bleed green block */
   .hero{background-color:var(--green-hero);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28' viewBox='0 0 56 28'%3E%3Cpath d='M0 14 Q7 6 14 14 T28 14 T42 14 T56 14' fill='none' stroke='%23ffffff' stroke-opacity='0.10' stroke-width='2'/%3E%3C/svg%3E");color:#fff;text-align:center;padding:96px 24px 104px}
   .hero h1{color:#fff;font-size:clamp(36px,5.4vw,56px);line-height:1.15;font-weight:500;max-width:760px;margin:0 auto 26px}
-  .hero p{max-width:660px;margin:0 auto;font-size:clamp(17.5px,2.2vw,20.5px);line-height:1.65;color:#eef5f1}
+  .hero p{max-width:660px;margin:0 auto;font-size:clamp(17.5px,2.2vw,20.5px);line-height:1.65;color:#edf2f4}
   .hero p + p{margin-top:14px}
-  .hero .btn{margin-top:44px;min-width:300px}
-  .hero .note{margin-top:18px;font-size:14.5px;color:#e9f5ee;letter-spacing:.02em}
+  .hero .btn{margin-top:44px;min-width:300px;background:#fff;color:var(--slate-dark)}
+  .hero .note{margin-top:18px;font-size:14.5px;color:#e8eef0;letter-spacing:.02em}
 
   /* Trust badges */
   .badges{padding:64px 24px 8px}
@@ -106,14 +106,14 @@
 
   /* Sections */
   section{scroll-margin-top:96px}
-  .label{text-align:center;text-transform:uppercase;letter-spacing:.22em;font-size:12.5px;font-weight:700;color:#5a6f64;margin:0 0 14px}
+  .label{text-align:center;text-transform:uppercase;letter-spacing:.22em;font-size:12.5px;font-weight:700;color:#5a6f78;margin:0 0 14px}
   .about{padding:84px 0 90px}
   .about h2,.location h2{font-size:clamp(32px,4.6vw,48px);text-align:center;line-height:1.2;margin-bottom:34px}
   .about .narrow p{font-size:17.5px;line-height:1.75;margin:0 0 22px}
   .portrait{margin:52px auto 0;text-align:center}
-  .headshot{width:172px;height:172px;border-radius:50%;margin:0 auto 16px;display:block;object-fit:cover;object-position:50% 18%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line),0 10px 28px rgba(38,49,47,.14);background:var(--wash)}
+  .headshot{width:172px;height:172px;border-radius:50%;margin:0 auto 16px;display:block;object-fit:cover;object-position:50% 18%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line),0 10px 28px rgba(37,49,58,.14);background:var(--wash)}
   .portrait .pname{font-size:17px;color:var(--ink)}
-  .portrait .pcred{color:#4f7266;font-size:15.5px;margin-top:2px}
+  .portrait .pcred{color:#4f6572;font-size:15.5px;margin-top:2px}
 
   /* Services — slate block */
   .services{background:var(--slate);color:#e8eef0;padding:72px 24px 84px;text-align:center}
@@ -137,7 +137,7 @@
   .loc-card h3{font-family:var(--sans);font-weight:700;font-size:17px;margin-bottom:10px}
   .loc-card p{margin:0 0 10px;font-size:16px;line-height:1.6}
   .counties{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-  .counties span,.counties a{border:1px solid #c4d4cd;color:var(--green-dark);font-size:14px;padding:4px 12px;border-radius:999px;background:#fbfdfc}
+  .counties span,.counties a{border:1px solid #c2d2da;color:var(--green-dark);font-size:14px;padding:4px 12px;border-radius:999px;background:#f9fbfc}
 .counties a:hover{text-decoration:none;border-color:var(--green);color:var(--green)}
 
   /* Getting started */
@@ -150,14 +150,14 @@
   .faq-item p{margin:0;font-size:16.5px;line-height:1.65}
   .start p{max-width:600px;margin:0 auto 8px;font-size:17.5px;line-height:1.7}
   .start .btn{margin-top:30px;min-width:300px}
-  .calendly-wrap{max-width:860px;margin:38px auto 0;border:1px solid var(--line);background:#fff;box-shadow:0 10px 34px rgba(38,49,47,.07);overflow:hidden}
+  .calendly-wrap{max-width:860px;margin:38px auto 0;border:1px solid var(--line);background:#fff;box-shadow:0 10px 34px rgba(37,49,58,.07);overflow:hidden}
   .cal-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 22px;border-bottom:1px solid var(--line);background:var(--wash);text-align:left}
   .cal-bar-text{font-size:15.5px;color:var(--body);line-height:1.45}
   .cal-bar-text strong{color:var(--ink)}
   .cal-bar .btn{white-space:nowrap}
   .cal-frame{display:block;width:100%;height:700px;border:0;background:#fff}
   @media(max-width:700px){.cal-frame{height:760px}.cal-bar{justify-content:center;text-align:center}}
-  .ibx-note{margin:34px auto 0;font-size:13.5px;line-height:1.6;color:#5c6f68;max-width:560px}
+  .ibx-note{margin:34px auto 0;font-size:13.5px;line-height:1.6;color:#5c6e78;max-width:560px}
 
   /* Footer */
   footer{background:var(--slate);color:#e8eef0;padding:64px 24px 34px}
