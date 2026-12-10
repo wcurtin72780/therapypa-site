@@ -27,6 +27,11 @@ For private-pay clients, no insurer ever sees a diagnosis or treatment notes, an
 
 ## Pages
 - Home: https://therapypa.com/
+- About William Curtin, LCSW: https://therapypa.com/about/
+- Specialties: https://therapypa.com/specialties/
+- Insurance & Fees (in-network with IBX; $200 self-pay; superbills): https://therapypa.com/insurance/
+- Frequently asked questions: https://therapypa.com/faq/
+- Therapy with IBX insurance: https://therapypa.com/ibx/
 - Online therapy in Philadelphia, PA: https://therapypa.com/philadelphia/
 - Online therapy in Bucks County, PA: https://therapypa.com/bucks-county/
 - Online therapy in Chester County, PA: https://therapypa.com/chester-county/

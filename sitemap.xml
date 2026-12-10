@@ -48,4 +48,16 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://therapypa.com/about/</loc>
+  </url>
+  <url>
+    <loc>https://therapypa.com/specialties/</loc>
+  </url>
+  <url>
+    <loc>https://therapypa.com/insurance/</loc>
+  </url>
+  <url>
+    <loc>https://therapypa.com/faq/</loc>
+  </url>
 </urlset>
